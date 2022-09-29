@@ -12,4 +12,4 @@
 
 * disable root ssh # vi /etc/ssh/sshd_config, look for PermitRootLogin, remove # and change value to no
 
-*
+* if desired, manage remotely via ssh
