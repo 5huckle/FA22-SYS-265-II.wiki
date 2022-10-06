@@ -12,3 +12,11 @@
 - adduser jibreel
 - username:deployer password:Deployer1 privilege:root
 - 
+
+## Troubleshooting
+
+### Problems
+
+- DNS not resolving from controller outwards, but could receive dns input ie could be pung by hostname but could not ping by hostname
+  - The fix had to do with adding my nameserver in resolv.conf, however he (Ali) added a new file to read from and I'm not entirely sure what 
+    he did, but it works now
