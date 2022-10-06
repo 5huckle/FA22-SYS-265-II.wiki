@@ -13,6 +13,12 @@
 - username:deployer password:Deployer1 privilege:root
 - 
 
+### ssh-keygen
+
+- ssh-keygen
+- ssh-copy-id -i ~/.ssh/id_rsa.pub deployer@ansible1-jibreel
+- ssh-copy-id -i ~/.ssh/id_rsa.pub deployer@ansible2-jibreel
+
 ## Ansible (both)
 
 ### Hostname and Network 
