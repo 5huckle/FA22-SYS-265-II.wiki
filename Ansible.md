@@ -13,6 +13,12 @@
 - username:deployer password:Deployer1 privilege:root
 - 
 
+## Ansible (both)
+
+### Hostname and Network 
+
+- Hostname and Network set up done through nmtui
+
 ## Troubleshooting
 
 ### Problems
