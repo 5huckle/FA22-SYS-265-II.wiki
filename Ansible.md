@@ -24,6 +24,19 @@
 ### Hostname and Network 
 
 - Hostname and Network set up done through nmtui
+- firewall-cmd --permanent --add-port=80/tcp # opens port for internet
+
+## Ansible Playbook
+
+### Setup
+
+- go to galaxy.ansible.com, go to search tab, pick a suitable role (you can filter)
+
+- use command line to download package onto linux box, look at the README on galaxy.ansible.com to see how the playbook should be set up
+
+- playbooks go in /deployer/ansible/roles
+
+- run ansible-playbook -i inventory.txt roles/main.yml # main.yml is the playbook being run, inventory.txt is the hostsfile, -i says read and parse hostfile
 
 ## Troubleshooting
 
