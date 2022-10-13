@@ -45,3 +45,9 @@
 - DNS not resolving from controller outwards, but could receive dns input ie could be pung by hostname but could not ping by hostname
   - The fix had to do with adding my nameserver in resolv.conf, however he (Ali) added a new file to read from and I'm not entirely sure what 
     he did, but it works now
+
+## Ansible Playbook
+
+### Ansible Playbook Structure
+
+<img width="431" alt="Screen Shot 2022-10-13 at 2 27 20 PM" src="https://user-images.githubusercontent.com/71235453/195677062-4863af09-893e-4ebc-b3f5-ce9846185ae1.png">
