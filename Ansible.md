@@ -46,6 +46,8 @@
   - The fix had to do with adding my nameserver in resolv.conf, however he (Ali) added a new file to read from and I'm not entirely sure what 
     he did, but it works now
 
+- Having a large issue with Win_Chocolately and ansible. It is not working and we cannot figure out why. Everything is correct on all of the systems and yet it still does not work. 
+
 ## Ansible Playbook
 
 ### Ansible Playbook Structure
