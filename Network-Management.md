@@ -21,11 +21,13 @@ Should look something like this
 
 <img width="346" alt="Screen Shot 2022-11-03 at 3 21 11 PM" src="https://user-images.githubusercontent.com/71235453/199815075-b9201a71-56fb-406c-862f-888333a3045a.png">
 
+Once this has finished installing, you will be able to remotely access and control ad01 without SSH
 
-### Open port 80 on windows commandline
+### Open ports on windows commandline (Note: This is not necessary for this lab, but I am leaving it in because it may be useful another time)
 
 > netsh advfirewall firewall add rule name="ALLOW SSH" dir=in action=allow protocol=TCP localport=80
 
 Check to see if the rule was created
 
 > netsh advfirewall firewall show rule name="ALLOW SSH"
+
