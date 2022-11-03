@@ -4,6 +4,8 @@ Basic set up includes DNS, Hostnames, IP addresses, Gateways, DHCP/No, Domains, 
 
 sconfig us a useful tool for setting up Windows Boxes
 
+ALWAYS RENAME SERVER BEFORE INSTALLATION
+
 ### OS Configuration
 
 Configure pfSense similarly as you did during SYS255.  If you run into trouble, here's the link to the [SYS255 Lab that covers pfSense](https://drive.google.com/open?id=1a-Kwc611NmL5LO5RuOpHpx0TWYslicZX).  A couple pointers:
