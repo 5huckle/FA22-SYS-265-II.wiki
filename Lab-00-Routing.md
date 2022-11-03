@@ -1,5 +1,7 @@
 ## Setup
 
+Basic set up includes DNS, Hostnames, IP addresses, Gateways, DHCP/No, Domains, and DNS servers. I say DNS twice because DNS is always an issue
+
 ### OS Configuration
 
 Configure pfSense similarly as you did during SYS255.  If you run into trouble, here's the link to the [SYS255 Lab that covers pfSense](https://drive.google.com/open?id=1a-Kwc611NmL5LO5RuOpHpx0TWYslicZX).  A couple pointers:
@@ -15,6 +17,8 @@ It will take a minute or so for a timeout to occur when configuring interfaces. 
 When you are done, your console should look like this 
 
 <img width="624" alt="Screen Shot 2022-11-03 at 2 20 18 PM" src="https://user-images.githubusercontent.com/71235453/199803288-d4583d1f-4c2e-4202-9720-7bd15b750104.png">
+
+
 
 
 ## Creating a New Local Account
