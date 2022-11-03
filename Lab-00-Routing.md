@@ -1,6 +1,8 @@
 ## Setup
 
-Basic set up includes DNS, Hostnames, IP addresses, Gateways, DHCP/No, Domains, and DNS servers. I say DNS twice because DNS is always an issue
+Basic set up includes DNS, Hostnames, IP addresses, Gateways, DHCP/No, Domains, and DNS servers. I say DNS twice because DNS is always an issue.
+
+sconfig us a useful tool for setting up Windows Boxes
 
 ### OS Configuration
 
