@@ -17,6 +17,10 @@ When you are done, your console should look like this
 <img width="624" alt="Screen Shot 2022-11-03 at 2 20 18 PM" src="https://user-images.githubusercontent.com/71235453/199803288-d4583d1f-4c2e-4202-9720-7bd15b750104.png">
 
 
+## Creating a New Local Account
+
+[Here](https://docs.google.com/document/d/1mnjUIZ1UqK6Klw2ZKlOs8Gf7nMETFqud6lb-eIyD2HE/edit)
+
 ## Troubleshooting
 
 ### Issues
