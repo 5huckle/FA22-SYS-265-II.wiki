@@ -13,6 +13,21 @@ Step 1: On MGMT01, go to Server Manager > (right click) All Servers > Add Server
 
 Step 2: Up on top, click Manage > Add Roles and Features. Go through the wizard, add the File Server Role to DFS 1 and 2 if they are not already installed. You may also need to add RSAT (Remote Server Administration Tools) >  Role Administration Tools
 
+Step 3: Install DFS Management tools and roles, 
+
+
+
+
+
+
+
+### Troubleshooting:
+
+If you run into this issue:
+
+![image](https://user-images.githubusercontent.com/71235453/201551707-80f9bc92-7d82-410c-821c-aa9ac42f1109.png)
+
+It is likely because you did not install the proper roles
 
 
 
