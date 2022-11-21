@@ -28,4 +28,8 @@ This adds the new user to the sudo group. Test by elevating to sudo via your new
 
 > https://www.digitalocean.com/community/tutorials/how-to-install-and-use-docker-on-ubuntu-20-04
 
+### Docker-Compose
+
+> https://www.digitalocean.com/community/tutorials/how-to-install-and-use-docker-compose-on-ubuntu-20-04
+
 
