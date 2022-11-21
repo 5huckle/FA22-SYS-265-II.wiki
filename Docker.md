@@ -24,4 +24,8 @@ After user is created, type:
 
 This adds the new user to the sudo group. Test by elevating to sudo via your new account
 
+### Docker
+
+> https://www.digitalocean.com/community/tutorials/how-to-install-and-use-docker-on-ubuntu-20-04
+
 
