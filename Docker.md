@@ -26,6 +26,8 @@ This adds the new user to the sudo group. Test by elevating to sudo via your new
 
 ### Docker
 
+Important note about docker: make sure to restart it at some point, especially if things are not working. 
+
 > https://www.digitalocean.com/community/tutorials/how-to-install-and-use-docker-on-ubuntu-20-04
 
 ### Docker-Compose
