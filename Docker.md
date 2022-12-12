@@ -39,5 +39,8 @@ Important note about docker: make sure to restart it at some point, especially i
 
 ## Using Git on Docker
 
+Basic Syntax
+
+![image](https://user-images.githubusercontent.com/71235453/206940806-f3a7ccbe-37f2-4bbd-b03b-6fa9fe791667.png)
 
 
