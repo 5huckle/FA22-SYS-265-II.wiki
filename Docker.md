@@ -36,8 +36,17 @@ Important note about docker: make sure to restart it at some point, especially i
 
 
 ***
+## Git
 
-## Using Git on Docker
+### Installation
+
+> sudo apt install git
+
+go to the repo you want to copy, go to the code tab, copy the SSH link
+
+> git clone 
+
+### Using Git on Docker
 
 Basic Syntax
 
