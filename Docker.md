@@ -44,7 +44,17 @@ Important note about docker: make sure to restart it at some point, especially i
 
 go to the repo you want to copy, go to the code tab, copy the SSH link
 
-> git clone 
+> git clone git@github.com:5huckle/FA22-SYS-265-II.git
+
+you should now have a new directory
+
+> ls #browse to your new directory
+
+> git add .
+
+>git status
+
+> git push
 
 ### Using Git on Docker
 
