@@ -52,7 +52,9 @@ you should now have a new directory
 
 > git add .
 
->git status
+> git status
+
+> git commit -m "appropriate message"
 
 > git push
 
